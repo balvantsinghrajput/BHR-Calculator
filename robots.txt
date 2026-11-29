@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://balvantsinghrajput.github.io/BHR-Calculator/sitemap.xml
