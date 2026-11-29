@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#7561f6">
+    <title>BHR Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    
+<div class="brand">
+    <img src="logo.svg" alt="BHR Calculator Logo" class="brand-logo">
+</div>
+
+</head>
+
+<body>
+
+<div class="app" id="app">
+
+    <div class="topbar">
+        <div class="brand">
+          
+        </div>
+
+        <div class="top-actions">
+            <button class="icon-btn" id="themeBtn" title="Toggle theme">☀</button>
+            <button class="icon-btn" id="historyBtn" title="History">◷</button>
+        </div>
+    </div>
+
+    <div class="calculator-card">
+
+        <div class="mode-row">
+            <span class="mode-label">CALCULATOR MODE</span>
+            <button id="scientificToggle" class="mode-switch">
+                Scientific <span>＋</span>
+            </button>
+        </div>
+
+        <div class="screen">
+            <div class="expression" id="expression">Ready to calculate</div>
+            <div class="result" id="result">0</div>
+
+            <div class="screen-actions">
+                <button id="copyBtn">▢ Copy result</button>
+                <button id="soundBtn">♫ Sound: OFF</button>
+            </div>
+        </div>
+
+        <div class="memory-row">
+            <button data-memory="MC">MC</button>
+            <button data-memory="MR">MR</button>
+            <button data-memory="M+">M+</button>
+            <button data-memory="M-">M-</button>
+            <button data-memory="MS">MS</button>
+        </div>
+
+        <div id="scientificPanel" class="scientific-panel hidden">
+            <button data-function="sin">sin</button>
+            <button data-function="cos">cos</button>
+            <button data-function="tan">tan</button>
+            <button data-function="sqrt">√</button>
+
+            <button data-function="square">x²</button>
+            <button data-function="reciprocal">1/x</button>
+            <button data-function="pi">π</button>
+            <button data-function="factorial">x!</button>
+        </div>
+
+        <div class="keypad">
+
+            <button class="special" data-action="clear">AC</button>
+            <button class="special" data-action="delete">⌫</button>
+            <button class="special" data-action="percent">%</button>
+            <button class="operator" data-operator="/">÷</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+            <button class="operator" data-operator="*">×</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+            <button class="operator" data-operator="-">−</button>
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+            <button class="operator" data-operator="+">+</button>
+
+            <button data-action="sign">±</button>
+            <button data-number="0">0</button>
+            <button data-action="decimal">.</button>
+            <button class="equals" data-action="equals">=</button>
+
+        </div>
+
+    </div>
+
+    <div class="history-panel hidden" id="historyPanel">
+        <div class="history-header">
+            <h2>History</h2>
+            <button id="clearHistory">Clear all</button>
+        </div>
+        <div id="historyList">
+            <p class="empty-history">Your calculations will appear here.</p>
+        </div>
+    </div>
+
+    <footer>
+        <span>BHR Calculator</span>
+        <span>Made for Modern Minds✦</span>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+<script src="script.js"></script>
+
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+            .then(() => console.log("BHR App is ready!"))
+            .catch(error => console.log("Service worker error:", error));
+    });
+}
+</script>
+</body>
+</html>

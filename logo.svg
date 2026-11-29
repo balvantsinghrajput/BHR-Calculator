@@ -1,0 +1,74 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 220">
+  <defs>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#BFCBFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="700" height="220" rx="30" fill="#10121C"/>
+
+  <!-- Logo icon -->
+  <rect x="25" y="35" width="150" height="150" rx="35"
+        fill="#191B30" stroke="url(#neon)" stroke-width="5"/>
+
+  <!-- Calculator -->
+  <rect x="62" y="53" width="76" height="110" rx="15"
+        fill="#252A47" stroke="#818CF8" stroke-width="2"/>
+
+  <rect x="72" y="65" width="56" height="25" rx="6" fill="#080D20"/>
+  <text x="120" y="84" text-anchor="end"
+        font-family="Arial" font-size="21" font-weight="bold"
+        fill="#22D3EE">0</text>
+
+  <!-- Buttons -->
+  <g fill="url(#neon)">
+    <rect x="73" y="100" width="23" height="20" rx="5"/>
+    <rect x="104" y="100" width="23" height="20" rx="5"/>
+    <rect x="73" y="127" width="23" height="20" rx="5"/>
+    <rect x="104" y="127" width="23" height="20" rx="5"/>
+  </g>
+
+  <g fill="#FFFFFF" font-family="Arial" font-size="15" font-weight="bold"
+     text-anchor="middle">
+    <text x="84.5" y="115">+</text>
+    <text x="115.5" y="115">−</text>
+    <text x="84.5" y="142">×</text>
+    <text x="115.5" y="142">÷</text>
+  </g>
+
+  <!-- Spark -->
+  <path d="M153 28 L160 42 L174 49 L160 56 L153 70 L146 56 L132 49 L146 42 Z"
+        fill="white"/>
+
+  <!-- Brand -->
+  <text x="205" y="105"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="75" font-weight="900" letter-spacing="-4"
+        fill="url(#silver)">BHR</text>
+
+  <!-- Accent stroke -->
+  <path d="M310 115 Q430 68 540 100"
+        fill="none" stroke="url(#neon)" stroke-width="8"
+        stroke-linecap="round"/>
+
+  <!-- Calculator text -->
+  <text x="208" y="143"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="27" font-weight="bold" letter-spacing="8"
+        fill="#FFFFFF">CALCULATOR</text>
+
+  <!-- Tagline -->
+  <text x="208" y="178"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" font-style="italic"
+        fill="#BFCBFF">Made for Modern Minds ✦</text>
+</svg>
